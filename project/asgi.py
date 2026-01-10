@@ -15,6 +15,8 @@ from django.core.asgi import get_asgi_application
 from apps.chatting.routing import websocket_urlpatterns
 
 
+import utils.transport
+import utils.session
 # application = ProtocolTypeRouter({
 #     "http": get_asgi_application(),
 #     "websocket": AuthMiddlewareStack(
