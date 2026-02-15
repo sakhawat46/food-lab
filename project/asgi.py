@@ -9,6 +9,8 @@ django_asgi_app = get_asgi_application()
 
 from apps.fastapi_app.app import fastapi_app
 
+import utils.transport
+import utils.session
 app = Starlette(routes=[
     Mount("/fast", app=fastapi_app),   # আগে FastAPI
     Mount("/", app=django_asgi_app),   # পরে Django (catch-all)
